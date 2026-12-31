@@ -1,0 +1,6 @@
+{
+  "name": "TapCast",
+  "description": "Mobile-first live streaming, co-hosts, social photo feed, and NPR creator wallet.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
